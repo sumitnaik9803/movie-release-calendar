@@ -1,0 +1,19 @@
+{
+  "name": "movie-release-calendar",
+  "version": "1.0.0",
+  "description": "A beautiful movie release calendar for Indian and Hollywood movies",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080 -o"
+  },
+  "keywords": [
+    "movies",
+    "calendar",
+    "releases",
+    "tmdb",
+    "indian-movies",
+    "hollywood"
+  ],
+  "author": "",
+  "license": "MIT"
+}
